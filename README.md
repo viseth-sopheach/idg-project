@@ -233,6 +233,6 @@ php artisan test
 
 ### Default seeded credentials
 ```
-email: admin@idg.com
+email: admin@gmail.com
 password: password
 ```

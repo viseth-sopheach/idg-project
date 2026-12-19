@@ -46,7 +46,7 @@ class UserFactory extends Factory
   {
     return $this->state(fn(array $attributes) => [
       'name' => 'TestUser',
-      'email' => 'admin@idg.com',
+      'email' => 'admin@gmail.com',
       'password' => Hash::make('password'),
     ]);
   }
