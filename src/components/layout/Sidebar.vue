@@ -170,7 +170,7 @@
             {{ authStore.user?.name ?? "Admin User" }}
           </p>
           <p class="text-xs text-gray-400 truncate">
-            {{ authStore.user?.email ?? "admin@idg.com" }}
+            {{ authStore.user?.email ?? "admin@gmail.com" }}
           </p>
         </div>
       </div>
